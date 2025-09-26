@@ -16,9 +16,10 @@ function convertPokemonToLi(pokemon) {
                     ${pokemon.types.map((type) => `<li class="type ${type}">${type}</li>`).join('')}
                 </ol>
 
-                //TODO: verificar caminho correto do sprite no retorno da API
-                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/${pokemon.number}.png"
-                     alt="${pokemon.name}">
+                <div class="spriteContainer">
+                    <img class="sprite" src="${pokemon.sprite}"
+                        alt="${pokemon.name}">
+                </div>
             </div>
         </li>
     `
